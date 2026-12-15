@@ -260,7 +260,7 @@ tabular: function [rows :block][
     ;;      ]
     ;; }
     
-    table: to :tabularTable @[rows attr 'header]!
+    table: to :tabularTable [rows attr 'header]!
 
     unless null? withAlignment: <= attr 'align [
         table\setAlignment withAlignment
